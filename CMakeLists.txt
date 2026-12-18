@@ -49,7 +49,9 @@ else()
 	endif()
 endif()
 
-add_subdirectory(${ae2f_CoreScript_Wh} ${ae2f_BinRoot}/ae2f/CoreScript)
+if(NOT TARGET ae2f::CoreScript)
+	add_subdirectory(${ae2f_CoreScript_Wh} ${ae2f_BinRoot}/${ae2f_submod}/ae2f/CoreScript)
+endif()
 
 # ---------------------------------------------------------------------------
 # aclspv::essential -- Apache-2.0 WITH LLVM-exception.
