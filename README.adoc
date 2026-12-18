@@ -1,0 +1,13 @@
+[subs="verbatim"]
+....
+             _                              _ _ 
+   __ _  ___| |___ _ ____   ___ _ __ _  ___| (_)
+  / _` |/ __| / __| '_ \ \ / (_|_) _` |/ __| | |
+ | (_| | (__| \__ \ |_) \ V / _ | (_| | (__| | |
+  \__,_|\___|_|___/ .__/ \_/ (_|_)__,_|\___|_|_|
+                  |_|                           
+....
+
+summary
+
+* this should have global features for cli tools which will be made future.
