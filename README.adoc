@@ -11,3 +11,13 @@
 summary
 
 * this should have global features for cli tools which will be made future.
+
+== license
+
+* link:LICENSE[LICENSE]: GNU General Public License v3.0 or later
+  (GPL-3.0-or-later).
+* link:LICENSES/Apache-2.0-LLVM-exception.txt[Apache-2.0 WITH LLVM-exception]:
+  the license of `aclspv::essential` (and of the LLVM project it is built
+  against), preserved here as required by Apache-2.0 section 4 and by the
+  LLVM exception.  It is kept separate from the GPL text; the exception is
+  what makes the combination lawful.

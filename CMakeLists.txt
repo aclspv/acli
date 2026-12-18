@@ -54,9 +54,10 @@ add_subdirectory(${ae2f_CoreScript_Wh} ${ae2f_BinRoot}/ae2f/CoreScript)
 # ---------------------------------------------------------------------------
 # aclspv::essential -- Apache-2.0 WITH LLVM-exception.
 #
-# This project is GPLv3. aclspv::essential keeps its own license; the LLVM
-# exception is what makes linking it with GPLv3 code acceptable, so its
-# notice is preserved verbatim alongside the GPLv3 text in LICENSE.
+# This project is GPL-3.0-or-later (see LICENSE).  aclspv::essential keeps
+# its own license; the LLVM exception is what makes linking it with GPLv3
+# code acceptable, so its notice is preserved verbatim in
+# LICENSES/Apache-2.0-LLVM-exception.txt and installed with the library.
 # ---------------------------------------------------------------------------
 ae2f_CoreLibFetch(aclspv essential master)
 
@@ -85,3 +86,17 @@ else()
 
 	set(ACLI_SHARED 0)
 endif()
+
+# ---------------------------------------------------------------------------
+# Licenses.
+#
+# The GPL-3.0-or-later text of aclspv::acli itself, plus the Apache-2.0 WITH
+# LLVM-exception notice of aclspv::essential (and LLVM), installed next to
+# the library so a recipient of an installed tree has both.
+# ---------------------------------------------------------------------------
+include(GNUInstallDirs)
+install(FILES
+	${PROJECT_SOURCE_DIR}/LICENSE
+	${PROJECT_SOURCE_DIR}/LICENSES/Apache-2.0-LLVM-exception.txt
+	DESTINATION ${CMAKE_INSTALL_DATADIR}/aclspv/acli
+	)
