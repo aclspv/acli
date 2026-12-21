@@ -102,3 +102,5 @@ install(FILES
 	${PROJECT_SOURCE_DIR}/LICENSES/Apache-2.0-LLVM-exception.txt
 	DESTINATION ${CMAKE_INSTALL_DATADIR}/aclspv/acli
 	)
+
+target_link_libraries(aclspv-acli PUBLIC aclspv::essential)
